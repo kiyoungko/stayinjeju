@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>MY PAGE · 금등첨화 · 저지맨션</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 헤더 (다른 페이지와 동일 + MY PAGE 링크 포함) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo" data-i18n="header.brand">
+          GEUMDEUNG · JEOJI
+        </a>
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="header.home">HOME</a>
+          <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+          <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+          <a href="story.html" data-i18n="header.story">STORY</a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+        <div id="user-info"
+             style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+          <img id="user-photo" width="32" style="border-radius:50%;" />
+          <span id="user-name" style="font-weight:600;"></span>
+
+          <a id="mypage-link"
+             href="mypage.html"
+             class="header-login"
+             style="cursor:pointer; display:none;">
+            MY PAGE
+          </a>
+
+          <a id="logoutBtn" class="header-login" style="cursor:pointer;">LOGOUT</a>
+        </div>
+
+        <div class="lang-switcher">
+          <button id="lang-current" type="button">KO ▾</button>
+          <ul id="lang-menu" class="lang-menu">
+            <li data-lang="en">EN · English</li>
+            <li data-lang="ko">KO · 한국어</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 -->
+  <main class="main mypage-main">
+    <!-- 상단 인트로 -->
+    <section class="mypage-hero">
+      <h1>MY PAGE</h1>
+      <p>
+        로그인한 회원 전용 페이지입니다.<br>
+        예약 내역 확인, 변경 및 취소를 여기에서 관리할 수 있습니다.
+      </p>
+    </section>
+
+    <section class="mypage-grid">
+      <!-- 왼쪽: 간단한 프로필/안내 -->
+      <aside class="mypage-sidebar">
+        <h2>내 정보</h2>
+        <p id="mypage-user-email" class="mypage-user-email">
+          (이메일 불러오는 중…)
+        </p>
+        <p class="mypage-hint">
+          추후에는 프로필 수정, 마케팅 동의 변경 등도<br>
+          이 영역에서 설정할 수 있도록 확장할 수 있어요.
+        </p>
+      </aside>
+
+      <!-- 오른쪽: 예약 내역 -->
+      <section class="mypage-reservations">
+        <div class="mypage-res-header">
+          <h2>예약 내역</h2>
+          <span id="mypage-res-count" class="mypage-res-count"></span>
+        </div>
+
+        <div id="reservations-list" class="reservation-list">
+          <!-- JS에서 예약 카드들을 렌더링 -->
+          <div class="reservation-empty">
+            예약 내역을 불러오는 중입니다…
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>ⓒ JEJU STAY · 금등첨화 &amp; 저지맨션 · MY PAGE</p>
+  </footer>
+
+  <!-- 스크립트 -->
+  <script src="script.js"></script>
+  <script type="module" src="mypage.js"></script>
+  <script type="module" src="auth-header.js"></script><!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="mypage.pageTitle">MY PAGE · JEJU STAY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo" data-i18n="header.brand">
+          GEUMDEUNG · JEOJI
+        </a>
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="header.home">HOME</a>
+          <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+          <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+          <a href="story.html" data-i18n="header.story">STORY</a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+        <div id="user-info"
+             style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+          <img id="user-photo" width="32" style="border-radius:50%;" />
+          <span id="user-name" style="font-weight:600;"></span>
+
+          <a id="mypage-link"
+             href="mypage.html"
+             class="header-login"
+             style="cursor:pointer; display:none;"
+             data-i18n="header.mypage">
+            MY PAGE
+          </a>
+
+          <a id="logoutBtn"
+             class="header-login"
+             style="cursor:pointer;"
+             data-i18n="header.logout">LOGOUT</a>
+        </div>
+
+        <div class="lang-switcher">
+          <button id="lang-current" type="button">KO ▾</button>
+          <ul id="lang-menu" class="lang-menu">
+            <li data-lang="en">EN · English</li>
+            <li data-lang="ko">KO · 한국어</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 -->
+  <main class="main mypage-main">
+    <!-- 상단 인트로 -->
+    <section class="mypage-hero">
+      <h1 data-i18n="mypage.hero.title">MY PAGE</h1>
+      <p data-i18n="mypage.hero.desc">
+        로그인한 회원 전용 페이지입니다.<br>
+        예약 내역 확인, 변경 및 취소를 여기에서 관리할 수 있습니다.
+      </p>
+    </section>
+
+    <section class="mypage-grid">
+      <!-- 왼쪽: 간단한 프로필/안내 -->
+      <aside class="mypage-sidebar">
+        <h2 data-i18n="mypage.sidebar.title">내 정보</h2>
+
+        <!-- JS로 email 채울 영역: 기본 안내문은 i18n -->
+        <p id="mypage-user-email"
+           class="mypage-user-email"
+           data-i18n="mypage.sidebar.emailLoading">
+          (이메일 불러오는 중…)
+        </p>
+
+        <p class="mypage-hint" data-i18n="mypage.sidebar.hint">
+          추후에는 프로필 수정, 마케팅 동의 변경 등도<br>
+          이 영역에서 설정할 수 있도록 확장할 수 있어요.
+        </p>
+      </aside>
+
+      <!-- 오른쪽: 예약 내역 -->
+      <section class="mypage-reservations">
+        <div class="mypage-res-header">
+          <h2 data-i18n="mypage.reservations.title">예약 내역</h2>
+          <span id="mypage-res-count" class="mypage-res-count"></span>
+        </div>
+
+        <div id="reservations-list" class="reservation-list">
+          <!-- JS에서 예약 카드들을 렌더링 -->
+          <div class="reservation-empty" data-i18n="mypage.reservations.loading">
+            예약 내역을 불러오는 중입니다…
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="mypage.footer">
+      ⓒ JEJU STAY · 금등첨화 &amp; 저지맨션 · MY PAGE
+    </p>
+  </footer>
+
+  <!-- 스크립트 (언어 토글 되려면 i18n-data + site-init 필요) -->
+  <script src="i18n-data.js"></script>
+  <script src="script.js"></script>
+  <script src="site-init.js"></script>
+  <script type="module" src="mypage.js"></script>
+  <script type="module" src="auth-header.js"></script>
+</body>
+</html>
+
+</body>
+</html>

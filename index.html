@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="index.pageTitle">금등첨화 · 저지맨션 | Stay</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <!-- 브랜드 로고 -->
+      <a href="index.html" class="brand-logo" data-i18n="header.brand">
+        GEUMDEUNG · JEOJI
+      </a>
+
+      <!-- 메인 메뉴 -->
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="header.home">HOME</a>
+        <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+        <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+        <a href="story.html" data-i18n="header.story">STORY</a>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <!-- 기본 로그인 버튼 (로그아웃 상태에서만 보임) -->
+      <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+      <!-- 로그인한 사용자 정보 (로그인 상태에서만 보이게) -->
+      <div id="user-info" style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+        <img id="user-photo" width="32" style="border-radius:50%;" />
+        <span id="user-name" style="font-weight:600;"></span>
+
+        <!-- ⭐ 로그인된 회원 전용 MY PAGE 링크 -->
+        <a id="mypage-link"
+           href="mypage.html"
+           class="header-login"
+           style="cursor:pointer; display:none;"
+           data-i18n="header.mypage">
+          MY PAGE
+        </a>
+
+        <a id="logoutBtn"
+           class="header-login"
+           style="cursor:pointer;"
+           data-i18n="header.logout">
+          LOGOUT
+        </a>
+      </div>
+
+      <div class="lang-switcher">
+        <button id="lang-current" type="button">EN ▾</button>
+        <ul id="lang-menu" class="lang-menu">
+          <li data-lang="en">EN · English</li>
+          <li data-lang="ko">KO · 한국어</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<main class="main">
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-tag" data-i18n="index.hero.tag">
+        JEJU · PRIVATE PENSION
+      </div>
+
+      <h1 data-i18n="index.hero.title">
+        금등첨화 · 저지맨션<br>제주에서 머무는 법
+      </h1>
+
+      <p data-i18n="index.hero.desc">
+        스테이폴리오에 소개된 그 공간, 이제 호스트가 직접 만든
+        전용 페이지에서 만나보세요.<br>
+        서쪽 바다와 한경면, 그리고 저지만의 공기를 천천히 느껴보는 시간.
+      </p>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/geumdeung-main.jpg" alt="금등첨화 전경">
+    </div>
+  </section>
+
+  <section>
+    <h2 class="stay-list-title" data-i18n="index.stayListTitle">
+      우리의 스테이
+    </h2>
+
+    <div class="stay-list">
+      <!-- 금등첨화 카드 -->
+      <article class="stay-card">
+        <div class="stay-card-image">
+          <img src="images/geumdeung-card.jpg" alt="금등첨화">
+        </div>
+
+        <div class="stay-card-body">
+          <h2 data-i18n="index.geum.title">
+            금등첨화 · Better than good
+          </h2>
+
+          <div class="stay-location" data-i18n="index.geum.location">
+            제주 한경면 · 4~8 인 스테이
+          </div>
+
+          <p class="stay-desc" data-i18n="index.geum.desc">
+            낮에는 햇살이 가득 들어오고, 저녁에는 조용히 불을 낮추어
+            책과 음악에 집중할 수 있는 공간. 프랑스에서 건너온 소품과
+            제주의 공기가 어울어지는 스테이입니다.
+          </p>
+
+          <div class="stay-meta">
+            <span data-i18n="index.geum.meta">
+              기준인원 4인 · 최대인원 8인 · 자쿠지 · 풀빌라 · 바베큐 · 파이어피트 · 정원
+            </span>
+
+            <a class="stay-link" href="geumdeung.html">
+              <span data-i18n="index.more">자세히 보기 →</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 저지맨션 카드 -->
+      <article class="stay-card">
+        <div class="stay-card-image">
+          <img src="images/jeoji-card.jpg" alt="저지맨션">
+        </div>
+
+        <div class="stay-card-body">
+          <h2 data-i18n="index.jeoji.title">
+            저지맨션 · Jeoji mansion
+          </h2>
+
+          <div class="stay-location" data-i18n="index.jeoji.location">
+            제주 저지리 · 정원 2인 스테이
+          </div>
+
+          <p class="stay-desc" data-i18n="index.jeoji.desc">
+            저지리 마을 한가운데, 정원과 거실, 주방이 자연스럽게 이어지는 구조의
+            저지맨션. 머무는 동안 집처럼 편안하게 쉬어갈 수 있도록 구성했습니다.
+          </p>
+
+          <div class="stay-meta">
+            <span data-i18n="index.jeoji.meta">
+              최대 2인 · 침실 · 주방
+            </span>
+
+            <a class="stay-link" href="jeoji.html">
+              <span data-i18n="index.more">자세히 보기 →</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer data-i18n="index.footer">
+  ⓒ JEJU STAY · 금등첨화 & 저지맨션 · Direct booking page (Draft)
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="i18n-data.js"></script>
+<script src="script.js"></script>
+<script src="site-init.js"></script>
+<script src="season-pricing.js"></script>
+<script src="room-calendar.js"></script>
+<script src="availability.js"></script>
+<script type="module" src="auth-header.js"></script>
+</body>
+</html>

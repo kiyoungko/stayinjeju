@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="jeoji.pageTitle">저지맨션 · Jeoji mansion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+</head>
+
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo" data-i18n="header.brand">GEUMDEUNG · JEOJI</a>
+
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="header.home">HOME</a>
+        <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+        <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+        <a href="story.html" data-i18n="header.story">STORY</a>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+      <div id="user-info" style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+        <img id="user-photo" width="32" style="border-radius:50%;" />
+        <span id="user-name" style="font-weight:600;"></span>
+
+        <a id="mypage-link"
+           href="mypage.html"
+           class="header-login"
+           style="cursor:pointer; display:none;"
+           data-i18n="header.mypage">MY PAGE</a>
+
+        <a id="logoutBtn"
+           class="header-login"
+           style="cursor:pointer;"
+           data-i18n="header.logout">LOGOUT</a>
+      </div>
+
+      <div class="lang-switcher">
+        <button id="lang-current" type="button">EN ▾</button>
+        <ul id="lang-menu" class="lang-menu">
+          <li data-lang="en">EN · English</li>
+          <li data-lang="ko">KO · 한국어</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<main class="main">
+  <!-- 히어로 -->
+  <section class="detail-hero">
+    <h1 class="detail-hero-title" data-i18n="jeoji.title">저지맨션 · Jeoji mansion</h1>
+    <p class="detail-hero-subtitle" data-i18n="jeoji.subtitle">제주 저지리 · 2 인 · 연못 · 주방</p>
+
+    <div class="detail-hero-image">
+      <div class="swiper main-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="images/j01.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j02.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j03.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j04.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j05.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j06.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j07.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j08.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j09.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j10.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j11.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j12.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j13.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j14.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j15.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j16.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j17.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j18.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j19.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j20.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/j21.jpg" alt=""></div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 갤러리 -->
+  <section class="photo-grid-section">
+    <div class="detail-gallery-header">
+      <h2 class="detail-section-title" data-i18n="jeoji.section.gallery">Photo Gallery</h2>
+
+      <button type="button"
+              id="jeoji-gallery-toggle-btn"
+              class="gallery-toggle-btn"
+              data-i18n="gallery.toggle.open">
+        전체 사진 / 카테고리별로 보기
+      </button>
+    </div>
+
+    <div id="jeoji-gallery-basic" class="photo-grid">
+      <img src="images/j01.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j02.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j03.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j04.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j05.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j06.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j07.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j08.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j09.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j10.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j11.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/j12.jpg" alt="" onclick="openModal(this.src)" />
+    </div>
+
+    <div id="jeoji-gallery-advanced" class="photo-gallery-advanced" style="display:none;">
+      <div class="gallery-tabs">
+        <button type="button" class="gallery-tab active" data-cat="all" data-i18n="gallery.tab.all">전체</button>
+        <button type="button" class="gallery-tab" data-cat="exterior" data-i18n="gallery.tab.exterior">Exterior (외관)</button>
+        <button type="button" class="gallery-tab" data-cat="interior" data-i18n="gallery.tab.interior">Interior (실내)</button>
+        <button type="button" class="gallery-tab" data-cat="bath" data-i18n="gallery.tab.bath">Bathroom</button>
+        <button type="button" class="gallery-tab" data-cat="night" data-i18n="gallery.tab.night">Night View</button>
+        <button type="button" class="gallery-tab" data-cat="detail" data-i18n="gallery.tab.detail">디테일 / 소품</button>
+      </div>
+
+      <div class="photo-grid" id="jeoji-advanced-grid">
+        <img src="images/j01.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/j02.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/j03.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/j04.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+
+        <img src="images/j05.jpg" alt="" data-cat="night" onclick="openModal(this.src)" />
+        <img src="images/j06.jpg" alt="" data-cat="night" onclick="openModal(this.src)" />
+
+        <img src="images/j07.jpg" alt="" data-cat="interior" onclick="openModal(this.src)" />
+        <img src="images/j08.jpg" alt="" data-cat="interior" onclick="openModal(this.src)" />
+        <img src="images/j09.jpg" alt="" data-cat="interior" onclick="openModal(this.src)" />
+
+        <img src="images/j10.jpg" alt="" data-cat="bath" onclick="openModal(this.src)" />
+
+        <img src="images/j11.jpg" alt="" data-cat="detail" onclick="openModal(this.src)" />
+        <img src="images/j12.jpg" alt="" data-cat="detail" onclick="openModal(this.src)" />
+        <!-- j13 ~ j21도 동일 패턴으로 추가 가능 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 상세 + 예약 -->
+  <section class="detail-grid">
+    <!-- 왼쪽 설명 -->
+    <div>
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="jeoji.info.intro.title">공간 소개</summary>
+        <p class="detail-text" data-i18n="jeoji.info.intro.body">
+          저지리 마을 한가운데에 자리한 2층 단독 스테이 입니다. 
+          거실 공간에는 파리 에펠탑이 그려진 벽지가 있어, 소파에 앉아 잠시 머무는 것만으로도 
+          마치 파리의 한 장면 속에 들어온 듯한 분위기를 느낄 수 있어요. 낮에는 부드러운 빛이 공간을 채우고,
+          저녁에는 조명과 함께 더욱 아늑한 분위기가 완성됩니다.지리 마을 한가운데에 자리한 2층 단독 스테이입니다.<br><br>
+          둘만의 조용한 여행, 혹은 친구·가족 단위의 작은 모임에 어울리는 집 같은 스테이를
+          떠올리며 준비한 공간입니다. 요리하고, 쉬고, 담소를 나누기 좋은 구조로 구성되어 있어
+          제주의 일상 같은 하루를 보내실 수 있어요.
+        </p>
+      </details>
+
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="jeoji.info.rooms.title">구성</summary>
+        <p class="detail-text" data-i18n="jeoji.info.rooms.body">
+          · 기본 최대 2인<br>
+          · 침실 1 (킹 사이즈 베드)<br>
+          · 화장실 1 (샤워) 욕실 1 (욕조)<br>
+          · 주방 / 식탁 / 거실<br>
+          · 작은 화실<br>
+        </p>
+      </details>
+
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="jeoji.info.guide.title">이용 안내</summary>
+        <p class="detail-text" data-i18n="jeoji.info.guide.body">
+          · 체크인 16:00 / 체크아웃 11:00<br>
+          · 최대 인원 초과 입실 불가<br>
+          · 예약자 외 방문객 출입 및 파티, 과음, 소음 유발 행위는 자제 요청<br>
+          · 실내 전 구역 금연 (위반 시 별도의 클리닝 비용 부과 가능)<br>
+          · 장기 숙박, 촬영·이벤트 등은 사전 문의 후 진행 가능<br>
+          · 상업 촬영, 상품 촬영, 드론 촬영 등은 반드시 사전 협의 필요<br>
+          · 시설 및 비품 훼손 시 실제 수리 비용이 청구될 수 있습니다.
+        </p>
+      </details>
+
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="jeoji.info.amenity.title">조식 &amp; 편의 시설</summary>
+        <p class="detail-text" data-i18n="jeoji.info.amenity.body">
+          · 간단한 조식 또는 웰컴 푸드가 제공될 수 있으며, 계절 및 운영 상황에 따라 변동될 수 있습니다.<br>
+          · 주방에는 기본 조리도구, 전기포트, 냉장고 등이 구비되어 있어 간단한 요리가 가능합니다.<br>
+          · Wi-Fi, TV, 냉·난방 설비가 준비되어 있습니다.<br>
+          · 전용 주차 공간을 (전기차 충전) 이용하실 수 있습니다.<br>
+          · 보다 자세한 구성은 예약 확정 후 안내 문자를 통해 다시 한 번 안내드립니다.
+        </p>
+      </details>
+
+      <details class="cancel-box">
+        <summary class="info-summary" data-i18n="cancel.title">Cancellation policy · 취소 및 환불 규정</summary>
+
+        <div class="cancel-inner">
+          <table class="cancel-table">
+            <thead>
+              <tr>
+                <th data-i18n="cancel.th.date">날짜 (체크인 기준)</th>
+                <th data-i18n="cancel.th.rate">Refund rate · 환불 비율</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td data-i18n="cancel.row.d10">체크인 10일 전까지 (until 10 days before check-in)</td>
+                <td data-i18n="cancel.row.r100">100% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="cancel.row.d9">체크인 9일 전까지 (until 9 days before check-in)</td>
+                <td data-i18n="cancel.row.r90">90% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="cancel.row.d8">체크인 8일 전까지 (until 8 days before check-in)</td>
+                <td data-i18n="cancel.row.r80">80% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="cancel.row.d7">체크인 7일 전까지 (until 7 days before check-in)</td>
+                <td data-i18n="cancel.row.r70">70% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="cancel.row.d6">체크인 6일 전까지 (until 6 days before check-in)</td>
+                <td data-i18n="cancel.row.r60">60% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="cancel.row.d5">체크인 5일 전까지 (until 5 days before check-in)</td>
+                <td data-i18n="cancel.row.r50">50% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="cancel.row.d4">체크인 4일 전까지 (until 4 days before check-in)</td>
+                <td data-i18n="cancel.row.r40">40% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="cancel.row.d3">체크인 3일 전 ~ 당일 (3 days prior to check-in)</td>
+                <td data-i18n="cancel.row.nrf">non-changeable / non-refundable</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- ✅ jeoji는 geum.cancel.notes가 아니라 cancel.notes 공통 or jeoji.cancel.notes로 -->
+          <ul class="cancel-notes" data-i18n="cancel.notes">
+            <li>비행기·선박 결항 등 <strong>기상 악화로 인한 이동수단 취소</strong>가 발생한 경우, 해당 사실을 증빙하는 서류를 제출하면 전액 환불됩니다.</li>
+            <li>결제 당일에 취소하더라도, 예약 확정 후에는 동일한 환불 규정이 적용됩니다. 예약 전 여행 일정을 충분히 확인해 주세요.</li>
+            <li>주기적으로 소독과 방역을 진행하고 있으나 주변환경의 특성상 벌레가 유입될수 있습니다. 이로 인한 환불은 불가합니다.</li>
+            <li>예약을 확정하는 것은 위의 모든 내용을 읽고 동의하셨음을 의미합니다.</li>
+          </ul>
+        </div>
+      </details>
+
+      <section class="location-section">
+        <h3 class="section-title" data-i18n="location.title">위치 및 정보</h3>
+
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps?q=33.319162,126.270289&z=16&output=embed"
+            width="100%"
+            height="360"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+    </div>
+
+    <!-- 오른쪽 예약 패널 -->
+    <aside class="booking-panel">
+      <section class="room-calendar-section room-calendar-inline">
+        <h2 data-i18n="booking.calendar.title">예약 가능 날짜</h2>
+
+        <p class="room-calendar-legend">
+          <span class="cal-dot cal-avail"></span> <span data-i18n="booking.legend.avail">예약 가능</span>
+          <span class="cal-dot cal-booked"></span> <span data-i18n="booking.legend.booked">예약 완료</span>
+          <span class="cal-dot cal-selected"></span> <span data-i18n="booking.legend.selected">선택한 일정</span>
+        </p>
+
+        <div id="jeoji-calendar" class="room-calendar"></div>
+      </section>
+
+      <div id="jeoji-total" class="room-total-price" data-i18n="booking.total.hint">
+        날짜를 선택하면 총 금액이 표시됩니다.
+      </div>
+
+      <!-- Guest -->
+      <div class="guest-selector">
+        <button id="guest-open-btn" class="guest-open-btn">
+          <span data-i18n="guest.label">Guests</span> · <span id="guest-summary">1 Adult</span>
+        </button>
+      </div>
+
+      <div id="guest-modal" class="guest-modal">
+        <div class="guest-modal-content">
+          <button class="guest-modal-close" id="guest-close-btn" aria-label="Close">×</button>
+
+          <h2 data-i18n="guest.title">Guests</h2>
+
+          <div class="guest-row">
+            <div>
+              <p class="guest-title" data-i18n="guest.adults">Adults</p>
+            </div>
+            <div class="guest-counter">
+              <button class="minus" data-type="adult">−</button>
+              <span id="adult-count">1</span>
+              <button class="plus" data-type="adult">+</button>
+            </div>
+          </div>
+
+          <div class="guest-row">
+            <div>
+              <p class="guest-title" data-i18n="guest.children">Children</p>
+              <p class="guest-desc" data-i18n="guest.children.desc">24 months ~ 12 years</p>
+            </div>
+            <div class="guest-counter">
+              <button class="minus" data-type="child">−</button>
+              <span id="child-count">0</span>
+              <button class="plus" data-type="child">+</button>
+            </div>
+          </div>
+
+          <div class="guest-row">
+            <div>
+              <p class="guest-title" data-i18n="guest.infants">Infants</p>
+              <p class="guest-desc" data-i18n="guest.infants.desc">24 months below</p>
+            </div>
+            <div class="guest-counter">
+              <button class="minus" data-type="infant">−</button>
+              <span id="infant-count">0</span>
+              <button class="plus" data-type="infant">+</button>
+            </div>
+          </div>
+
+          <button class="guest-next-btn" id="guest-done-btn" data-i18n="guest.done">Done</button>
+        </div>
+      </div>
+
+      <!-- 결제 -->
+      <div class="room-payment-method">
+        <p class="room-payment-title" data-i18n="booking.payment.title">결제 방법</p>
+
+        <label class="room-pay-option">
+          <input type="radio" name="jeoji-pay-method" value="card" checked>
+          <span data-i18n="booking.payment.card">카드 결제 (15% 할인)</span>
+        </label>
+
+        <label class="room-pay-option">
+          <input type="radio" name="jeoji-pay-method" value="bank">
+          <span data-i18n="booking.payment.bank">계좌 이체 (15% 할인)</span>
+        </label>
+
+        <p id="jeoji-discount-line" class="room-discount-line" data-i18n="booking.payment.hint">
+          현재: 카드 결제 기준 금액이 표시됩니다.
+        </p>
+      </div>
+
+      <button class="booking-button" id="jeoji-main-reserve-btn" data-i18n="booking.reserve.jeoji">
+        저지맨션 예약하기
+      </button>
+
+      <p class="booking-note" data-i18n="booking.note">
+        날짜와 인원을 선택하고 예약하기를 누르면 결제가 가능합니다.
+        결제 후 MY PAGE에서 예약확인을 해주세요.
+      </p>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <p data-i18n="footer.copy.jeoji">ⓒ JEJU STAY · 저지맨션 (Draft)</p>
+</footer>
+
+<!-- 사진 모달 -->
+<div id="photo-modal" class="photo-modal">
+  <button class="modal-prev" onclick="prevModal(event)">‹</button>
+  <img id="photo-modal-img" alt="">
+  <button class="modal-next" onclick="nextModal(event)">›</button>
+</div>
+
+<script src="admin-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="i18n-data.js"></script>
+<script src="site-init.js"></script>
+<script src="season-pricing.js"></script>
+<script src="room-calendar.js"></script>
+<script src="availability.js"></script>
+
+<!-- (가능하면) script.js는 제거 추천. 일단 유지해야 하면 아래에 둬도 됨 -->
+<script src="script.js"></script>
+
+<script type="module" src="auth-header.js"></script>
+<script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=abcde12345"></script>
+<script src="map-embed.js"></script>
+
+<!-- ✅ 맨 마지막에 booking 3개 추가 -->
+<script src="booking-state.js"></script>
+<script src="booking-ui.js"></script>
+<script src="booking.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="login.pageTitle">LOGIN · JEJU STAY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo" data-i18n="header.brand">
+        GEUMDEUNG · JEOJI
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="header.home">HOME</a>
+        <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+        <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+        <a href="story.html" data-i18n="header.story">STORY</a>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+      <div id="user-info" style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+        <img id="user-photo" width="32" style="border-radius:50%;" />
+        <span id="user-name" style="font-weight:600;"></span>
+
+        <a id="mypage-link"
+           href="mypage.html"
+           class="header-login"
+           style="cursor:pointer; display:none;"
+           data-i18n="header.mypage">MY PAGE</a>
+
+        <a id="logoutBtn"
+           class="header-login"
+           style="cursor:pointer;"
+           data-i18n="header.logout">LOGOUT</a>
+      </div>
+
+      <div class="lang-switcher">
+        <button id="lang-current" type="button">EN ▾</button>
+        <ul id="lang-menu" class="lang-menu">
+          <li data-lang="en">EN · English</li>
+          <li data-lang="ko">KO · 한국어</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="login-page">
+  <section class="login-box">
+    <h1 class="login-title" data-i18n="login.title">LOGIN</h1>
+    <p class="login-subtitle" data-i18n="login.subtitle">
+      원하시는 로그인 방식을 선택해 주세요.
+    </p>
+
+    <div class="login-buttons">
+      <button class="btn-social google" data-i18n="login.google">
+        Google 계정으로 로그인
+      </button>
+    </div>
+
+    <div class="login-divider">
+      <span data-i18n="login.or">or</span>
+    </div>
+
+    <div class="login-email-links">
+      <a href="#" class="login-link" data-i18n="login.email">Login with Email</a>
+      <span class="login-sep">|</span>
+      <a href="#" class="login-link" data-i18n="login.signup">Sign up</a>
+    </div>
+  </section>
+</main>
+
+<!-- Email Login / Signup Modal -->
+<div id="email-modal" class="email-modal">
+  <div class="email-modal-backdrop"></div>
+
+  <div class="email-modal-dialog">
+    <button type="button" class="email-modal-close" aria-label="Close">×</button>
+
+    <div class="email-modal-header">
+      <h2 id="email-modal-title" class="email-modal-title" data-i18n="login.modal.loginTitle">
+        Login with Email
+      </h2>
+      <p id="email-modal-subtitle" class="email-modal-subtitle" data-i18n="login.modal.loginSubtitle">
+        예약 관리를 위해 이메일과 비밀번호로 로그인하세요.
+      </p>
+    </div>
+
+    <!-- 로그인 폼 -->
+    <form id="email-login-form" class="email-form is-active">
+      <div class="email-field">
+        <label for="login-email" data-i18n="login.form.emailLabel">Email</label>
+        <input
+          type="email"
+          id="login-email"
+          autocomplete="email"
+          required
+          data-i18n="login.form.emailPlaceholder"
+          placeholder="you@example.com"
+        />
+      </div>
+
+      <div class="email-field">
+        <label for="login-password" data-i18n="login.form.passwordLabel">Password</label>
+        <input
+          type="password"
+          id="login-password"
+          autocomplete="current-password"
+          required
+          data-i18n="login.form.passwordPlaceholder"
+          placeholder="비밀번호"
+        />
+      </div>
+
+      <button type="submit" class="email-btn-main" data-i18n="login.form.loginBtn">
+        로그인
+      </button>
+
+      <p class="email-modal-switch">
+        <span data-i18n="login.form.noAccount">아직 계정이 없나요?</span>
+        <a href="#" data-switch="signup" data-i18n="login.form.switchToSignup">회원가입</a>
+      </p>
+    </form>
+
+    <!-- 회원가입 폼 -->
+    <form id="email-signup-form" class="email-form">
+      <div class="email-field">
+        <label for="signup-email" data-i18n="login.form.emailLabel">Email</label>
+        <input
+          type="email"
+          id="signup-email"
+          autocomplete="email"
+          required
+          data-i18n="login.form.emailPlaceholder"
+          placeholder="you@example.com"
+        />
+      </div>
+
+      <div class="email-field">
+        <label for="signup-password" data-i18n="login.form.passwordLabel">Password</label>
+        <input
+          type="password"
+          id="signup-password"
+          autocomplete="new-password"
+          required
+          data-i18n="login.form.signupPasswordPlaceholder"
+          placeholder="6자 이상 비밀번호"
+        />
+      </div>
+
+      <div class="email-field">
+        <label for="signup-password-confirm" data-i18n="login.form.confirmPasswordLabel">Confirm Password</label>
+        <input
+          type="password"
+          id="signup-password-confirm"
+          autocomplete="new-password"
+          required
+          data-i18n="login.form.confirmPasswordPlaceholder"
+          placeholder="비밀번호 확인"
+        />
+      </div>
+
+      <div class="email-checkbox">
+        <label>
+          <input type="checkbox" id="signup-marketing" />
+          <span data-i18n="login.form.marketingConsent">
+            마케팅 소식·프로모션 이메일 수신에 동의합니다.
+          </span>
+        </label>
+      </div>
+
+      <button type="submit" class="email-btn-main" data-i18n="login.form.signupBtn">
+        회원가입
+      </button>
+
+      <p class="email-modal-switch">
+        <span data-i18n="login.form.hasAccount">이미 계정이 있나요?</span>
+        <a href="#" data-switch="login" data-i18n="login.form.switchToLogin">이메일 로그인</a>
+      </p>
+    </form>
+  </div>
+</div>
+
+<footer data-i18n="index.footer">
+  ⓒ JEJU STAY · 금등첨화 & 저지맨션 · Direct booking page (Draft)
+</footer>
+
+<script src="i18n-data.js"></script>
+<script src="script.js"></script>
+<script src="site-init.js"></script>
+<script type="module" src="login-auth.js"></script>
+<script type="module" src="auth-header.js"></script>
+</body>
+</html>

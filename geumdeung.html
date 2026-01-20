@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="geum.pageTitle">금등첨화 · Better than good</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+</head>
+
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo" data-i18n="header.brand">GEUMDEUNG · JEOJI</a>
+
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="header.home">HOME</a>
+        <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+        <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+        <a href="story.html" data-i18n="header.story">STORY</a>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <!-- 기본 로그인 버튼 (로그아웃 상태에서만 보임) -->
+      <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+      <!-- 로그인한 사용자 정보 (로그인 상태에서만 보이게) -->
+      <div id="user-info" style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+        <img id="user-photo" width="32" style="border-radius:50%;" />
+        <span id="user-name" style="font-weight:600;"></span>
+
+        <!-- ⭐ 로그인된 회원 전용 MY PAGE 링크 -->
+        <a id="mypage-link"
+           href="mypage.html"
+           class="header-login"
+           style="cursor:pointer; display:none;"
+           data-i18n="header.mypage">
+          MY PAGE
+        </a>
+
+        <a id="logoutBtn" class="header-login" style="cursor:pointer;" data-i18n="header.logout">LOGOUT</a>
+      </div>
+
+      <div class="lang-switcher">
+        <button id="lang-current" type="button">KO ▾</button>
+        <ul id="lang-menu" class="lang-menu">
+          <li data-lang="en">EN · English</li>
+          <li data-lang="ko">KO · 한국어</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+  <!-- 히어로 섹션 -->
+  <section class="detail-hero">
+    <h1 class="detail-hero-title" data-i18n="geum.title">금등첨화 · Better than good</h1>
+    <p class="detail-hero-subtitle" data-i18n="geum.subtitle">제주 한경면 · 4~8 인 전용 · 욕조 · 테라스</p>
+
+    <div class="detail-hero-image">
+      <div class="swiper main-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="images/g01.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g02.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g03.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g04.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g05.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g06.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g07.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g08.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g09.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g10.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g11.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g12.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g13.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g14.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g15.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g16.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g17.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g18.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g19.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g20.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g21.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g22.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g23.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g24.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g25.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g26.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g27.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g28.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g29.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g30.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g31.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g32.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g33.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g34.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g35.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g36.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g37.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g38.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g39.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g40.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g41.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g42.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g43.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g44.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g45.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g46.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g47.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g48.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g49.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g50.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g51.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g52.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g53.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g54.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g55.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g56.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g57.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g58.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g59.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g60.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g61.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g62.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g63.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g64.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g65.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g66.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g67.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g68.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g69.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g70.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g71.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g72.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g73.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g74.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g75.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g76.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g77.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g78.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g79.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g80.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g81.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g82.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g83.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g84.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g85.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g86.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g87.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g88.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g89.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g90.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g91.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g92.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g93.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g94.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g95.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g96.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g97.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g98.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g99.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g100.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g101.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g102.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g103.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g104.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g105.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g106.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g107.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g108.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g109.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g110.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g111.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g112.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g113.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g114.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g115.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g116.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g117.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g118.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g119.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g120.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g121.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g122.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g123.jpg" alt=""></div>
+          <div class="swiper-slide"><img src="images/g124.jpg" alt=""></div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 포토 그리드 -->
+  <section class="photo-grid-section">
+    <div class="detail-gallery-header">
+      <h2 class="detail-section-title" data-i18n="geum.section.gallery">Photo Gallery</h2>
+
+      <button type="button" id="geum-gallery-toggle-btn" class="gallery-toggle-btn" data-i18n="geum.gallery.toggle.open">
+        전체 사진 / 카테고리별로 보기
+      </button>
+    </div>
+
+    <div id="geum-gallery-basic" class="photo-grid">
+      <img src="images/g01.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g02.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g03.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g04.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g05.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g06.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g07.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g08.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g09.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g10.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g11.jpg" alt="" onclick="openModal(this.src)" />
+      <img src="images/g12.jpg" alt="" onclick="openModal(this.src)" />
+    </div>
+
+    <div id="geum-gallery-advanced" class="photo-gallery-advanced" style="display:none;">
+      <div class="gallery-tabs">
+        <button type="button" class="gallery-tab active" data-cat="all" data-i18n="geum.gallery.tab.all">Total</button>
+        <button type="button" class="gallery-tab" data-cat="exterior" data-i18n="geum.gallery.tab.exterior">Exterior</button>
+        <button type="button" class="gallery-tab" data-cat="interior" data-i18n="geum.gallery.tab.interior">Interior</button>
+        <button type="button" class="gallery-tab" data-cat="bath" data-i18n="geum.gallery.tab.bath">Bathroom</button>
+        <button type="button" class="gallery-tab" data-cat="night" data-i18n="geum.gallery.tab.night">Night View</button>
+        <button type="button" class="gallery-tab" data-cat="detail" data-i18n="geum.gallery.tab.detail">Detail / Decor</button>
+      </div>
+
+      <div id="gallery-advanced-grid" class="photo-grid">
+        <img src="images/g01.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/g02.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/g03.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/g04.jpg" alt="" data-cat="night" onclick="openModal(this.src)" />
+        <img src="images/g05.jpg" alt="" data-cat="night" onclick="openModal(this.src)" />
+        <img src="images/g06.jpg" alt="" data-cat="night" onclick="openModal(this.src)" />
+        <img src="images/g07.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/g08.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)" />
+        <img src="images/g09.jpg" alt="" data-cat="interior" onclick="openModal(this.src)" />
+        <img src="images/g10.jpg" alt="" data-cat="interior" onclick="openModal(this.src)" />
+        <img src="images/g11.jpg" alt="" data-cat="interior" onclick="openModal(this.src)" />
+        <img src="images/g12.jpg" alt="" data-cat="interior" onclick="openModal(this.src)" />
+
+        <!-- g13 ~ g124 -->
+        <img src="images/g13.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g14.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g15.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g16.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g17.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g18.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g19.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g20.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g21.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g22.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g23.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g24.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g25.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g26.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g27.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g28.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g29.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g30.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g31.jpg" alt="" data-cat="detail" onclick="openModal(this.src)">
+        <img src="images/g32.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g33.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g34.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g35.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g36.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g37.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g38.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g39.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g40.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g41.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g42.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g43.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g44.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g45.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g46.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g47.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g48.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g49.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g50.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g51.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g52.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g53.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g54.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g55.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g56.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g57.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g58.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g59.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g60.jpg" alt="" data-cat="night" onclick="openModal(this.src)">
+        <img src="images/g61.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g62.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g63.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g64.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g65.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g66.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g67.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g68.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g69.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g70.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g71.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g72.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g73.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g74.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g75.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g76.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g77.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g78.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g79.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g80.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g81.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g82.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g83.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g84.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g85.jpg" alt="" data-cat="exterior" onclick="openModal(this.src)">
+        <img src="images/g86.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g87.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g88.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g89.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g90.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g91.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g92.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g93.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g94.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g95.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g96.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g97.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g98.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g99.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g100.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g101.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g102.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g103.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g104.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g105.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g106.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g107.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g108.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g109.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g110.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g111.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g112.jpg" alt="" data-cat="bath" onclick="openModal(this.src)">
+        <img src="images/g113.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g114.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g115.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g116.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g117.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g118.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g119.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g120.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g121.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g122.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+        <img src="images/g123.jpg" alt="" data-cat="iexterior" onclick="openModal(this.src)">
+        <img src="images/g124.jpg" alt="" data-cat="interior" onclick="openModal(this.src)">
+      </div>
+    </div>
+  </section>
+
+  <!-- 상세 설명 + 예약 패널 -->
+  <section class="detail-grid">
+    <div>
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="geum.section.overview">공간 소개</summary>
+        <p class="detail-text" data-i18n="geum.text.overview">
+          금등첨화는 둥근 중정과 하얀 벽돌 외벽, 야자수와 정원으로 둘러싸인 단독 하우스 스테이입니다.<br>
+          넓은 창과 폴딩도어를 통해 정원과 실내 수영장이 한눈에 들어오며, 낮에는 햇살이 가득 들어오는
+          밝은 거실에서 책을 읽거나 음악을 들으며 여유로운 시간을 보낼 수 있습니다.<br><br>
+          저녁에는 조명과 물소리, 정원의 나무들이 어우러져 조용하고 아늑한 분위기를 만들어 줍니다.
+          실내 자쿠지와 실내 온수 수영장, 바비큐가 가능한 테라스까지 하루 동안 우리 일행만 사용하는
+          프라이빗 하우스를 온전히 경험하실 수 있습니다.
+        </p>
+      </details>
+
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="geum.section.layout">구성</summary>
+        <p class="detail-text" data-i18n="geum.text.layout">
+          · 기준 4인 / 최대 8인<br>
+          · 침실 2 (더블 침대 등)<br>
+          · 욕실 2 <br>
+          · 넓은 거실 + 다이닝 공간<br>
+          · 실내 자쿠지 1<br>
+          · 실내 온수 수영장 1 (사시 사철 운영)<br>
+          · 중정을 둘러싼 잔디 정원과 마당, 야외 좌석 테라스<br>
+          · 바비큐 이용 가능한 야외 공간<br>
+          · 주방 / 조리도구 / 식기 / 커피·티 세트 / 기본 조미료
+        </p>
+      </details>
+
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="geum.section.info">이용 안내</summary>
+        <p class="detail-text" data-i18n="geum.text.info">
+          · 체크인 16:00 / 체크아웃 11:00<br>
+          · 예약 인원 외 방문객 출입 및 파티, 과음·소음 유발 행위는 자제 부탁드립니다.<br>
+          · 실내 전 구역 금연이며, 위반 시 별도 청소비가 청구될 수 있습니다.<br>
+          · 상업 촬영, 제품·브랜드 촬영, 프로모션 촬영 등은 사전 협의 없이 진행이 불가합니다.<br>
+          · 주변이 조용한 주거·농가 지역이므로 야간 실외 소음에 특히 유의해 주세요.
+        </p>
+      </details>
+
+      <details class="info-box">
+        <summary class="info-summary" data-i18n="geum.section.meal">조식 &amp; 편의 시설</summary>
+        <p class="detail-text" data-i18n="geum.text.meal">
+          · 첫 1박 조식이 제공됩니다.(전복죽 - 알러지가 있을경우 미리 알려주시면 감사하겠습니다.)<br>
+          · 연박 이용 시 일정 횟수 이상일 경우, 중간 청소 또는 수건 교체 서비스가 제공됩니다.<br>
+          · 실내 수영장은 사시 사철 온수가 제공됩니다.<br>
+          · 객실에는 기본 어메니티(타월, 샴푸, 바디워시 등)가 준비되어 있습니다.<br>
+          · 야외 바비큐 이용 시 숯/그릴 세팅 비용이 별도로 발생할 수 있으며, 우천·강풍 시 이용이 제한될 수 있습니다.<br>
+          · 무료 주차, 와이파이 이용이 가능하며, 정원과 테라스를 자유롭게 이용하실 수 있습니다.
+        </p>
+      </details>
+
+      <details class="cancel-box">
+        <summary class="info-summary" data-i18n="geum.cancel.title">Cancellation policy · 취소 및 환불 규정</summary>
+
+        <div class="cancel-inner">
+          <table class="cancel-table">
+            <thead>
+              <tr>
+                <th data-i18n="geum.cancel.th.date">날짜 (체크인 기준)</th>
+                <th data-i18n="geum.cancel.th.rate">Refund rate · 환불 비율</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="geum.cancel.row.10d">체크인 10일 전까지 (until 10 days before check-in)</td>
+                <td data-i18n="geum.cancel.rate.100">100% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="geum.cancel.row.9d">체크인 9일 전까지 (until 9 days before check-in)</td>
+                <td data-i18n="geum.cancel.rate.90">90% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="geum.cancel.row.8d">체크인 8일 전까지 (until 8 days before check-in)</td>
+                <td data-i18n="geum.cancel.rate.80">80% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="geum.cancel.row.7d">체크인 7일 전까지 (until 7 days before check-in)</td>
+                <td data-i18n="geum.cancel.rate.70">70% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="geum.cancel.row.6d">체크인 6일 전까지 (until 6 days before check-in)</td>
+                <td data-i18n="geum.cancel.rate.60">60% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="geum.cancel.row.5d">체크인 5일 전까지 (until 5 days before check-in)</td>
+                <td data-i18n="geum.cancel.rate.50">50% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="geum.cancel.row.4d">체크인 4일 전까지 (until 4 days before check-in)</td>
+                <td data-i18n="geum.cancel.rate.40">40% refunded</td>
+              </tr>
+              <tr>
+                <td data-i18n="geum.cancel.row.3d">체크인 3일 전 ~ 당일 (3 days prior to check-in)</td>
+                <td data-i18n="geum.cancel.rate.none">non-changeable / non-refundable</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ul class="cancel-notes">
+            <li data-i18n="geum.cancel.note.1">
+              비행기·선박 결항 등 <strong>기상 악화로 인한 이동수단 취소</strong>가 발생한 경우,
+              해당 사실을 증빙하는 서류를 제출하면 전액 환불됩니다. (체크인 당일에 한함)
+            </li>
+            <li data-i18n="geum.cancel.note.2">
+              결제 당일에 취소하더라도, 예약 확정 후에는 동일한 환불 규정이 적용됩니다.
+              예약 전 여행 일정을 충분히 확인해 주세요.
+            </li>
+            <li data-i18n="geum.cancel.note.3">
+              주기적으로 소독과 방역을 진행하고 있으나 주변환경의 특성상 벌레가 유입될수 있습니다. 이로 인한 환불은 불가합니다.
+            </li>
+            <li data-i18n="geum.cancel.note.4">
+              예약을 확정하는 것은 위의 모든 내용을 읽고 동의하셨음을 의미합니다.
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <section class="location-section">
+        <h3 class="section-title" data-i18n="geum.location.title">위치 및 정보</h3>
+
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps?q=33.348973,126.202161&z=16&output=embed"
+            width="100%"
+            height="360"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </section>
+    </div>
+
+    <aside class="booking-panel">
+      <section class="room-calendar-section room-calendar-inline">
+        <h2 data-i18n="geum.booking.calendarTitle">예약 가능 날짜</h2>
+
+        <p class="room-calendar-legend">
+          <span class="cal-dot cal-avail"></span> <span data-i18n="geum.booking.legend.avail">예약 가능</span>
+          <span class="cal-dot cal-booked"></span> <span data-i18n="geum.booking.legend.booked">예약 완료</span>
+          <span class="cal-dot cal-selected"></span> <span data-i18n="geum.booking.legend.selected">선택한 일정</span>
+        </p>
+
+        <div id="geum-calendar" class="room-calendar"></div>
+      </section>
+
+      <div id="geum-total" class="room-total-price" data-i18n="geum.booking.totalHint">
+        날짜를 선택하면 총 금액이 표시됩니다.
+      </div>
+
+      <div class="guest-selector">
+        <button id="guest-open-btn" class="guest-open-btn">
+          <span data-i18n="geum.guest.buttonPrefix">Guests ·</span>
+          <span id="guest-summary">1 Adult</span>
+        </button>
+      </div>
+
+      <div id="guest-modal" class="guest-modal">
+        <div class="guest-modal-content">
+          <button class="guest-modal-close" id="guest-close-btn">×</button>
+
+          <h2 data-i18n="geum.guest.title">Guests</h2>
+
+          <div class="guest-row">
+            <div>
+              <p class="guest-title" data-i18n="geum.guest.adults">Adults</p>
+            </div>
+            <div class="guest-counter">
+              <button class="minus" data-type="adult">−</button>
+              <span id="adult-count">1</span>
+              <button class="plus" data-type="adult">+</button>
+            </div>
+          </div>
+
+          <div class="guest-row">
+            <div>
+              <p class="guest-title" data-i18n="geum.guest.children">Children</p>
+              <p class="guest-desc" data-i18n="geum.guest.childrenDesc">24 months ~ 12 years</p>
+            </div>
+            <div class="guest-counter">
+              <button class="minus" data-type="child">−</button>
+              <span id="child-count">0</span>
+              <button class="plus" data-type="child">+</button>
+            </div>
+          </div>
+
+          <div class="guest-row">
+            <div>
+              <p class="guest-title" data-i18n="geum.guest.infants">Infants</p>
+              <p class="guest-desc" data-i18n="geum.guest.infantsDesc">24 months below</p>
+            </div>
+            <div class="guest-counter">
+              <button class="minus" data-type="infant">−</button>
+              <span id="infant-count">0</span>
+              <button class="plus" data-type="infant">+</button>
+            </div>
+          </div>
+
+          <button class="guest-next-btn" id="guest-done-btn" data-i18n="geum.guest.done">Done</button>
+        </div>
+      </div>
+
+      <div class="room-payment-method">
+        <p class="room-payment-title" data-i18n="geum.pay.title">결제 방법</p>
+
+        <label class="room-pay-option">
+          <input type="radio" name="geum-pay-method" value="card" checked>
+          <span data-i18n="geum.pay.card">카드 결제 (정가)</span>
+        </label>
+
+        <label class="room-pay-option">
+          <input type="radio" name="geum-pay-method" value="bank">
+          <span data-i18n="geum.pay.bank">계좌 이체 (예: 5% 할인)</span>
+        </label>
+
+        <p id="geum-discount-line" class="room-discount-line" data-i18n="geum.pay.discountLine">
+          현재: 카드 결제 기준 금액이 표시됩니다.
+        </p>
+      </div>
+
+      <button class="booking-button" id="geum-main-reserve-btn" data-i18n="geum.booking.reserveBtn">
+        금등첨화 예약하기
+      </button>
+
+      <p class="booking-note" data-i18n="booking.note">
+        날짜와 인원을 선택하고 예약하기를 누르면 결제가 가능합니다.
+        결제 후 MY PAGE에서 예약확인을 해주세요.
+      </p>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <p data-i18n="footer.copy.geum">ⓒ JEJU STAY · 금등첨화 (Draft)</p>
+</footer>
+
+<div id="photo-modal" class="photo-modal">
+  <button class="modal-prev" onclick="prevModal(event)">‹</button>
+  <img id="photo-modal-img" alt="">
+  <button class="modal-next" onclick="nextModal(event)">›</button>
+</div>
+
+<script src="admin-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="i18n-data.js"></script>
+<script src="site-init.js"></script>
+<script src="season-pricing.js"></script>
+<script src="room-calendar.js"></script>
+<script src="availability.js"></script>
+
+<!-- (가능하면) script.js는 제거 추천. 일단 유지해야 하면 아래에 둬도 됨 -->
+<script src="script.js"></script>
+
+<script type="module" src="auth-header.js"></script>
+<script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=abcde12345"></script>
+<script src="map-embed.js"></script>
+
+<!-- ✅ 맨 마지막에 booking 3개 추가 -->
+<script src="booking-state.js"></script>
+<script src="booking-ui.js"></script>
+<script src="booking.js"></script>
+
+</body>
+</html>

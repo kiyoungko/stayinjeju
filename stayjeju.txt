@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>금등첨화 · Better than good</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <div class="logo">JEJU STAY</div>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="geumdeung.html">금등첨화</a>
+        <a href="jeoji.html">저지맨션</a>
+    </nav>
+</header>
+
+<main class="main">
+    <section class="detail-hero">
+        <h1 class="detail-hero-title">금등첨화 · Better than good</h1>
+        <p class="detail-hero-subtitle">제주 한경면 · 2인 전용 · 욕조 · 테라스</p>
+        <div class="detail-hero-image">
+    <img src="images/geumdeung-main.jpg" alt="금등첨화 메인">
+</div>
+    </section>
+
+    <section class="detail-grid">
+        <div>
+            <h2 class="detail-section-title">공간 소개</h2>
+            <p class="detail-text">
+                햇살이 깊게 들어오는 거실, 조용히 음악과 책에 집중할 수 있는 밤의 조명,
+                그리고 프랑스에서 건너온 소품들로 구성된 따뜻한 2인 전용 스테이입니다.<br><br>
+                스테이폴리오에서 보셨던 감성을 그대로 담되,
+                호스트가 직접 꾸미고 관리하는 공간입니다.
+            </p>
+
+            <h2 class="detail-section-title" style="margin-top:24px;">구성</h2>
+            <p class="detail-text">
+                · 2인 전용 스테이<br>
+                · 더블 침대 1<br>
+                · 욕조<br>
+                · 작은 테라스<br>
+                · 주방 / 조리도구 / 커피·티
+            </p>
+
+            <h2 class="detail-section-title" style="margin-top:24px;">이용 안내</h2>
+            <p class="detail-text">
+                · 체크인 16:00 / 체크아웃 11:00<br>
+                · 실내 금연<br>
+                · 반려동물 동반 불가<br>
+                · 촬영·프로모션 문의는 별도 연락
+            </p>
+        </div>
+
+        <aside class="booking-panel">
+    <div class="price-line">
+        <div class="price-main">₩000,000~/1박</div>
+        <div class="price-sub">시즌별 요금 변동</div>
+    </div>
+
+    <div class="price-line">
+        <span>기본 2인</span>
+        <span>최대 2인</span>
+    </div>
+
+    <div style="margin-top:12px; font-size:12px;">
+        <label for="geumdeung-checkin">체크인</label><br>
+        <input id="geumdeung-checkin" type="date" style="width:100%; margin:4px 0 8px;">
+
+        <label for="geumdeung-checkout">체크아웃</label><br>
+        <input id="geumdeung-checkout" type="date" style="width:100%; margin:4px 0 8px;">
+
+        <label for="geumdeung-guests">인원</label><br>
+        <select id="geumdeung-guests" style="width:100%; margin:4px 0 8px;">
+            <option value="1">1명</option>
+            <option value="2" selected>2명</option>
+        </select>
+    </div>
+
+    <button class="booking-button"
+        onclick="openGmail(
+            'kiyoungko0109@gmail.com',
+            '금등첨화 예약 문의',
+            '안녕하세요.\n금등첨화 예약 문의드립니다.\n\n체크인/체크아웃/인원:\n'
+        )">
+    Gmail로 예약 문의하기
+</button>
+<button class="booking-button-secondary"
+        onclick="location.href='tel:+82186216652'">
+    전화로 문의하기
+</button>
+
+<button class="booking-button-kakao"
+        onclick="location.href='https://pf.kakao.com/komb1313'">
+    카카오톡 문의하기
+</button>
+
+<button class="booking-button-whatsapp"
+        onclick="location.href='https://wa.me/821086216652'">
+    WhatsApp 문의하기
+</button>
+
+    <p class="booking-note">
+        날짜와 인원을 선택하고 버튼을 누르면,
+        예약 문의 메일이 자동으로 작성됩니다. 내용 확인 후 보내 주세요.
+    </p>
+</aside>
+    </section>
+</main>
+
+<footer>
+    ⓒ JEJU STAY · 금등첨화 (Draft)
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

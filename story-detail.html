@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="storyDetail.pageTitle">STORY · JOURNAL | JEJU STAY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo" data-i18n="header.brand">GEUMDEUNG · JEOJI</a>
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="header.home">HOME</a>
+          <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+          <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+          <a href="story.html" data-i18n="header.story" class="active">STORY</a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+        <div id="user-info" style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+          <img id="user-photo" width="32" style="border-radius:50%;" />
+          <span id="user-name" style="font-weight:600;"></span>
+
+          <a id="mypage-link" href="mypage.html" class="header-login"
+             style="cursor:pointer; display:none;" data-i18n="header.mypage">MY PAGE</a>
+
+          <a id="logoutBtn" class="header-login" style="cursor:pointer;" data-i18n="header.logout">LOGOUT</a>
+        </div>
+
+        <div class="lang-switcher">
+          <button id="lang-current" type="button">KO ▾</button>
+          <ul id="lang-menu" class="lang-menu">
+            <li data-lang="en">EN · English</li>
+            <li data-lang="ko">KO · 한국어</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main story-detail-main">
+    <div class="story-detail-back">
+      <a href="story.html" data-i18n="storyDetail.backLink">← STORY · JOURNAL로 돌아가기</a>
+    </div>
+
+    <!-- ✅ 여기엔 data-i18n 금지 -->
+    <article id="story-detail" class="story-detail-article">
+      <div id="story-loading" data-i18n="storyDetail.loading">로딩 중…</div>
+    </article>
+  </main>
+
+  <footer>
+    <p data-i18n="storyDetail.footer">ⓒ JEJU STAY · 금등첨화 &amp; 저지맨션 · STORY / JOURNAL</p>
+  </footer>
+
+  <script src="i18n-data.js"></script>
+  <script src="script.js"></script>
+  <script src="site-init.js"></script>
+
+  <!-- ✅ 공용 데이터 먼저 -->
+  <script src="story-data.js"></script>
+  <!-- ✅ 상세 렌더 -->
+  <script src="story-detail.js"></script>
+
+  <script type="module" src="auth-header.js"></script>
+</body>
+</html>

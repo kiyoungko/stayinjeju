@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>STORY · JOURNAL | 금등첨화 · 저지맨션</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 헤더 : 다른 페이지와 동일 구조 (MY PAGE 포함) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo" data-i18n="header.brand">
+          GEUMDEUNG · JEOJI
+        </a>
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="header.home">HOME</a>
+          <a href="geumdeung.html" data-i18n="header.geum">금등첨화</a>
+          <a href="jeoji.html" data-i18n="header.jeoji">저지맨션</a>
+          <a href="story.html" data-i18n="header.story" class="active">STORY</a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <!-- 기본 로그인 버튼 (로그아웃 상태에서만 보임) -->
+        <a href="login.html" class="header-login" data-i18n="header.login">LOGIN</a>
+
+        <!-- 로그인한 사용자 정보 (로그인 상태에서만 보이게) -->
+        <div id="user-info"
+             style="display:none; margin-left:15px; display:flex; align-items:center; gap:10px;">
+          <img id="user-photo" width="32" style="border-radius:50%;" />
+          <span id="user-name" style="font-weight:600;"></span>
+
+          <!-- ⭐ 로그인한 회원 전용 MY PAGE 링크 -->
+          <a id="mypage-link"
+             href="mypage.html"
+             class="header-login"
+             style="cursor:pointer; display:none;"
+             data-i18n="header.mypage">
+            MY PAGE
+          </a>
+
+          <a id="logoutBtn" class="header-login" style="cursor:pointer;" data-i18n="header.logout">LOGOUT</a>
+        </div>
+
+        <!-- 언어 선택 -->
+        <div class="lang-switcher">
+          <button id="lang-current" type="button">KO ▾</button>
+          <ul id="lang-menu" class="lang-menu">
+            <li data-lang="en">EN · English</li>
+            <li data-lang="ko">KO · 한국어</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 -->
+  <main class="main story-main">
+    <section class="story-hero">
+      <h1 data-i18n="story.hero.title">STORY · JOURNAL</h1>
+      <p data-i18n="story.hero.desc">
+        금등첨화와 저지맨션의 이야기, 그리고 제주의 여행기를 모았습니다.
+      </p>
+    </section>
+
+    <section class="story-categories">
+      <button
+        class="story-cat-btn story-cat-active"
+        data-category="geum"
+        data-i18n="story.cat.geum">
+        금등첨화 스토리
+      </button>
+
+      <button
+        class="story-cat-btn"
+        data-category="jeoji"
+        data-i18n="story.cat.jeoji">
+        저지맨션 스토리
+      </button>
+
+      <button
+        class="story-cat-btn"
+        data-category="travel"
+        data-i18n="story.cat.travel">
+        여행기
+      </button>
+
+      <button
+        class="story-cat-btn"
+        data-category="notice"
+        data-i18n="story.cat.notice">
+        공지 · 블로그
+      </button>
+
+      <button
+        class="story-cat-btn"
+        data-category="review"
+        data-i18n="story.cat.review">
+        리뷰 · Reviews
+      </button>
+    </section>
+
+    <section id="story-list" class="story-list">
+      <!-- JS에서 카드 렌더링 -->
+    </section>
+
+    <!-- =========================
+         REVIEW SCREENSHOT GALLERY
+         ========================= -->
+    <!-- ✅ 리뷰 갤러리: 기본은 숨김 -->
+    <section id="review-gallery" class="story-review-gallery" style="display:none;">
+      <h2 class="detail-section-title" data-i18n="story.reviews.title">
+        Guest Reviews · 투숙객 후기
+      </h2>
+
+      <div class="review-gallery-sub" data-i18n="story.reviews.sub">
+        인스타그램 스토리/DM으로 남겨주신 후기들 중 일부입니다.
+      </div>
+
+      <div class="review-masonry">
+        <!-- Masonry 아이템들 -->
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-01.jpeg" alt="Guest review 1"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-02.jpeg" alt="Guest review 2"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-03.jpeg" alt="Guest review 3"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-04.jpeg" alt="Guest review 4"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-05.jpeg" alt="Guest review 5"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-06.jpeg" alt="Guest review 6"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-07.jpeg" alt="Guest review 7"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-08.jpeg" alt="Guest review 8"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-09.jpeg" alt="Guest review 9"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-10.jpeg" alt="Guest review 10"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-11.jpeg" alt="Guest review 11"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-12.jpeg" alt="Guest review 12"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-13.jpeg" alt="Guest review 13"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-14.jpeg" alt="Guest review 14"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-15.jpeg" alt="Guest review 15"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-16.jpeg" alt="Guest review 16"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-17.jpeg" alt="Guest review 17"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-18.jpeg" alt="Guest review 18"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-19.jpeg" alt="Guest review 19"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-20.jpeg" alt="Guest review 20"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-21.jpeg" alt="Guest review 21"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-22.jpeg" alt="Guest review 22"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-23.jpeg" alt="Guest review 23"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-24.jpeg" alt="Guest review 24"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-25.jpeg" alt="Guest review 25"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-26.jpeg" alt="Guest review 26"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-27.jpeg" alt="Guest review 27"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-28.jpeg" alt="Guest review 28"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-29.jpeg" alt="Guest review 29"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-30.jpeg" alt="Guest review 30"></div>
+        <div class="review-masonry-item"><img src="images/reviews/review-insta-31.jpeg" alt="Guest review 31"></div>
+      </div>
+    </section>
+
+    <!-- 리뷰 풀스크린 모달 -->
+    <div id="review-modal" class="review-modal">
+      <div class="review-modal-backdrop"></div>
+      <div class="review-modal-inner">
+        <img id="review-modal-img" src="" alt="Guest review full view">
+      </div>
+    </div>
+
+    <!-- STORY 모달 -->
+    <div id="story-modal" class="story-modal">
+      <div class="story-modal-backdrop"></div>
+      <div class="story-modal-panel">
+        <button id="story-modal-close" type="button" class="story-modal-close" aria-label="Close">×</button>
+        <div class="story-modal-meta">
+          <span id="modal-cat"></span>
+          <span class="dot">·</span>
+          <span id="modal-date"></span>
+        </div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-body" class="story-modal-body"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p data-i18n="footer.story">ⓒ JEJU STAY · 금등첨화 &amp; 저지맨션 · STORY / JOURNAL</p>
+  </footer>
+
+  <!-- 스크립트 -->
+  <script src="i18n-data.js"></script>
+<script src="script.js"></script>
+<script src="site-init.js"></script>
+
+<script src="story-data.js"></script>
+<script src="story.js"></script>
+
+<script src="reviews-gallery.js"></script>
+<script type="module" src="auth-header.js"></script>
+
+</body>
+</html>
